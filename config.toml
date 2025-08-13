@@ -1,0 +1,7 @@
+[exporter]
+scrape_interval = 15
+port = 6969
+
+[graphql]
+graph_endpoint = "https://gateway.thegraph.com/api/73b09012e7e6301b5e0e20b45fd66b48/subgraphs/id/4xkDLEfEpWo5XJ9x8mYjBwKDKHMAPbRdqm1j2fXYhF2A"
+bidder_address = "0xF905168FB8Df460F2eBcD2eb35773BA8cdFD9087"
